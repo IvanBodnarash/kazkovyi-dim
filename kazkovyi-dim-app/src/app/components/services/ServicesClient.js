@@ -50,6 +50,7 @@ export default function ServicesClient({ services }) {
                     key={service._id}
                     data-aos="fade-up"
                     data-aos-delay={index * 100}
+                    data-aos-once={true}
                     title={service.title}
                     img={service.image}
                     shortDescription={service.shortDescription}
@@ -66,6 +67,7 @@ export default function ServicesClient({ services }) {
                   <ServiceCard
                     key={service._id}
                     data-aos="fade-up"
+                    data-aos-once={true}
                     title={service.title}
                     img={service.image}
                     shortDescription={service.shortDescription}

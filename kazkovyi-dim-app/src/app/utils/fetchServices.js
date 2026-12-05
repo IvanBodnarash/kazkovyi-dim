@@ -1,7 +1,7 @@
 import { client } from "@/sanity/client";
 
 export async function fetchServices() {
-  const SERVICES_QUERY = `*[_type == "services"]{
+  const SERVICES_QUERY = `*[_type == "services"] | order(coalesce(publishedAt, _createdAt) desc){
     _id,
     title,
     image,
@@ -11,7 +11,8 @@ export async function fetchServices() {
       _key,
       alt,
       asset
-    }
+    },
+    publishedAt
   }`;
 
   const options = { next: { revalidate: 30 } };
