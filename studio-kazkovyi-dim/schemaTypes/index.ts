@@ -4,6 +4,7 @@ import {charsType} from './charsType'
 import {reviewsType} from './reviewsType'
 import {servicesType} from './servicesType'
 import {contactsType} from './contactsType'
+import { faqType } from './faqType'
 
 export const schemaTypes = [
   eventsType,
@@ -11,5 +12,6 @@ export const schemaTypes = [
   charsType,
   reviewsType,
   servicesType,
+  faqType,
   contactsType,
 ]
