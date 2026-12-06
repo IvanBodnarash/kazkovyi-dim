@@ -58,13 +58,13 @@ export default function FaqsClient({ faqs = [] }) {
         </h2>
 
         {/* FAQ list */}
-        <div className="mt-8 pl-4 flex flex-col gap-2">
+        <div className="mt-4 md:mt-8 pl-4 flex flex-col gap-2">
           {faqs.map((faq, index) => {
             const { question, description } = getFaqContent(faq);
 
             const isOpen = activeFaq === faq._id;
 
-            const hiddenOnMobile = index >= 3 && !showAllMobile;
+            const hiddenOnMobile = index >= 5 && !showAllMobile;
 
             return (
               <div
