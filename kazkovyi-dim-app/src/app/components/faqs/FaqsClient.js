@@ -58,7 +58,7 @@ export default function FaqsClient({ faqs = [] }) {
         </h2>
 
         {/* FAQ list */}
-        <div className="mt-4 flex flex-col gap-2">
+        <div className="mt-8 pl-4 flex flex-col gap-2">
           {faqs.map((faq, index) => {
             const { question, description } = getFaqContent(faq);
 
@@ -147,7 +147,7 @@ export default function FaqsClient({ faqs = [] }) {
             <button
               type="button"
               onClick={handleShowAllMobile}
-              className="font-calibri text-white border border-white rounded-full px-6 py-2 cursor-pointer hover:bg-white hover:text-ochre-500 transition-colors"
+              className="font-calibri text-ochre-500 border border-ochre-500 rounded-full px-6 py-2 cursor-pointer hover:bg-ochre hover:text-ochre transition-colors"
             >
               {showAllMobile ? t("buttons.showLessButton") : t("buttons.viewAllButton")}
             </button>
