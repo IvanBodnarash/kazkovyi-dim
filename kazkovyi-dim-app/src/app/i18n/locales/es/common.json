@@ -36,6 +36,7 @@
 
   "serviceMessages": {
     "descriptionUnavailable": "Descripción no disponible",
-    "gallery": "Galería"
+    "gallery": "Galería",
+    "imageUnavailable": "Imagen no disponible"
   }
 }
