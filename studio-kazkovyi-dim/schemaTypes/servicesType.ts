@@ -1,4 +1,4 @@
-import {defineField, defineType} from 'sanity'
+import { defineField, defineType } from 'sanity'
 
 export const servicesType = defineType({
   name: 'services',
@@ -66,5 +66,12 @@ export const servicesType = defineType({
         layout: 'grid',
       },
     }),
-  ],
+
+    defineField({
+      name: 'publishedAt',
+      type: 'datetime',
+      initialValue: () => new Date().toISOString(),
+      validation: (rule) => rule.required(),
+    }),
+  ]
 })
