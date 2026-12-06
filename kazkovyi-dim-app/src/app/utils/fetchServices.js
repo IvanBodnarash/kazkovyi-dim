@@ -10,7 +10,8 @@ export async function fetchServices() {
     gallery[]{
       _key,
       alt,
-      asset
+      asset,
+      "dimensions": asset->metadata.dimensions
     },
     publishedAt
   }`;
