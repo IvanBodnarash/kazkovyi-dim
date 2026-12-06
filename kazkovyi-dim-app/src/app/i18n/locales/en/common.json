@@ -7,6 +7,7 @@
     "about": "About us",
     "reviews": "Reviews",
     "connectButton": "Contact us",
+    "faq": "FAQ",
     "adminButton": "Admin"
   },
 
@@ -23,7 +24,8 @@
     "about": "About us",
     "characters": "Characters",
     "reviews": "Client reviews",
-    "services": "Services"
+    "services": "Services",
+    "faq": "Frequently Asked Questions"
   },
 
   "contactUs": "Call us",

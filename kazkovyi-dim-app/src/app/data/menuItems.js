@@ -5,4 +5,5 @@ export const menuItems = [
   { href: "#chars", label: "header.characters" },
   { href: "#reviews", label: "header.reviews" },
   { href: "#services", label: "header.services" },
+  { href: "#faq", label: "header.faq" },
 ];

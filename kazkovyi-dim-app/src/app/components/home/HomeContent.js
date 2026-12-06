@@ -1,12 +1,12 @@
-import JsonLd from "@/app/seo/jsonLd";
 import MainHero from "../hero/MainHero";
 import EventsWrapper from "../events/EventsWrapper";
 import AboutUsWrapper from "../aboutUs/AboutUsWrapper";
 import CharactersWrapper from "../characters/CharactersWrapper";
 import ReviewsWrapper from "../reviews/ReviewsWrapper";
 import ServicesWrapper from "../services/ServicesWrapper";
+import FaqsWrapper from "../faqs/FaqsWrapper";
 import Footer from "../footer/Footer";
-import { AboutUsSvg, CharactersSvg, EventsSvg, HeroSvg, ReviewsSvg, ServiceSvg } from "../ui/SvgElements";
+import { AboutUsSvg, CharactersSvg, EventsSvg, FaqSvg, HeroSvg, ReviewsSvg, ServiceSvg } from "../ui/SvgElements";
 
 export default function HomeContent() {
   return (
@@ -65,6 +65,15 @@ export default function HomeContent() {
         </div>
 
         <ServiceSvg />
+
+        <div
+          id="faq"
+          className="bg-crema bg-cover items-center justify-center min-h-full xl:min-h-screen pt-12 sm:p-14 gap-16"
+        >
+          <FaqsWrapper />
+        </div>
+
+        <FaqSvg />
 
         <Footer />
       </div>
